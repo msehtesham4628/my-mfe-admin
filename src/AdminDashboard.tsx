@@ -77,3 +77,4 @@ const AdminDashboard: React.FC<AdminDashboardProps> = ({ token }) => {
 };
 
 export default AdminDashboard;
+
